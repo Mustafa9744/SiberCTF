@@ -1,0 +1,11 @@
+/* SIBER//CTF v8.0 — Sertifika Hazırlık, Bankacılık & Web Koruma */
+:root{ --bank:#00d4aa; --ccna:#1ba0d7; --ceh:#ff6b35; --tr:#e30a17; }
+.ct-card{border:1px solid var(--line2);border-left:3px solid var(--bank);border-radius:12px;background:linear-gradient(155deg,rgba(0,212,170,.08),var(--sf));padding:12px;margin-bottom:9px}
+.ct-card h4{font-family:var(--mono);font-size:13.5px;color:var(--cyan);margin-bottom:4px}
+.ct-card p{font-size:12px;color:var(--mut);line-height:1.5}
+.ct-badge{display:inline-block;font-family:var(--mono);font-size:9.5px;padding:2px 7px;border-radius:6px;background:rgba(0,212,170,.14);color:var(--bank);border:1px solid rgba(0,212,170,.35);margin:0 4px 5px 0}
+.ct-badge.tr{background:rgba(227,10,23,.14);color:#ff8a90;border-color:rgba(227,10,23,.4)}
+.ct-badge.ccna{background:rgba(27,160,215,.14);color:#7cd4f8;border-color:rgba(27,160,215,.4)}
+.ct-tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.ct-tab{font-family:var(--mono);font-size:11px;padding:6px 10px;border-radius:8px;border:1px solid var(--line2);background:var(--bg1);color:var(--mut);cursor:pointer}
+.ct-tab.on{border-color:var(--bank);color:var(--bank);background:rgba(0,212,170,.12)}

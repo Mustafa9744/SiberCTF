@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <include domain="sharedpref" path="." />
+    <include domain="database" path="." />
+    <include domain="file" path="app_webview/Local Storage/" />
+    <exclude domain="file" path="app_webview/Cache/" />
+    <exclude domain="file" path="app_webview/GPUCache/" />
+</full-backup-content>

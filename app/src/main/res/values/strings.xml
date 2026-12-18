@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">SiberCTF Akademisi</string>
+    <string name="ok">TAMAM</string>
+    <string name="cancel">İPTAL</string>
+    <string name="yes">EVET</string>
+    <string name="no">HAYIR</string>
+    <string name="share_via">Paylaş</string>
+    <string name="reminder_channel">Günlük hatırlatma</string>
+    <string name="reminder_title">SiberCTF Akademisi</string>
+    <string name="reminder_text">Serini bozma! Bugünkü görevin seni bekliyor.</string>
+</resources>

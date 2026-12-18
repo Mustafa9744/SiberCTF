@@ -1,0 +1,4 @@
+-keepattributes JavascriptInterface,*Annotation*,SourceFile,LineNumberTable
+-keep class com.siberctf.akademi.MainActivity$Bridge { *; }
+-keepclassmembers class com.siberctf.akademi.MainActivity$Bridge { @android.webkit.JavascriptInterface <methods>; }
+-dontwarn org.jetbrains.annotations.**

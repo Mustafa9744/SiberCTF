@@ -1,0 +1,12 @@
+/* SIBER//CTF v7.0 — Google Yolu, Mimari Tasarım & İleri Red/Blue Pratikler */
+:root{ --gg:#4285f4; --gg-g:#34a853; --gg-y:#fbbc05; --gg-r:#ea4335; }
+.el-card{border:1px solid var(--line2);border-left:3px solid var(--gg);border-radius:12px;background:linear-gradient(155deg,rgba(66,133,244,.08),var(--sf));padding:13px;margin-bottom:10px}
+.el-card h4{font-family:var(--mono);font-size:13.5px;color:var(--cyan);margin-bottom:5px}
+.el-card p{font-size:12.5px;color:var(--mut);line-height:1.55}
+.el-opt{display:block;width:100%;text-align:left;padding:11px 12px;margin-bottom:7px;border-radius:10px;border:1px solid var(--line2);background:var(--bg1);color:var(--text);font-size:13px;cursor:pointer;line-height:1.45}
+.el-opt:active{transform:scale(.985)}
+.el-opt.ok{border-color:var(--green);background:var(--green-gl);color:var(--green)}
+.el-opt.no{border-color:var(--red);background:rgba(255,77,94,.08);color:#ffc9cf}
+.el-tag{display:inline-block;font-family:var(--mono);font-size:9.5px;padding:2px 7px;border-radius:6px;background:rgba(66,133,244,.14);color:#8ab4f8;border:1px solid rgba(66,133,244,.35);margin-right:5px}
+.el-grid{display:grid;grid-template-columns:1fr;gap:8px;margin:10px 0}
+@media(min-width:580px){.el-grid{grid-template-columns:1fr 1fr}}

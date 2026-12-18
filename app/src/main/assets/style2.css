@@ -1,0 +1,49 @@
+/* SIBER//CTF v3 — yeni panel stilleri + cilalar */
+:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.kbd{font-family:var(--mono);font-size:10px;border:1px solid var(--line2);border-bottom-width:2px;border-radius:5px;padding:1px 6px;color:var(--mut);background:var(--bg1)}
+/* komut paleti */
+.pal-row{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg1);margin-bottom:6px;cursor:pointer}
+.pal-row:active{border-color:var(--green);background:var(--green-gl)}
+.pal-k{font-family:var(--mono);font-size:12.5px;color:var(--green);font-weight:700;flex:none;max-width:46%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pal-d{flex:1;font-size:11.5px;color:var(--mut);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pal-go{flex:none;font-size:14px;color:var(--cyan)}
+/* rapor */
+.rep-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px;margin:10px 0}
+.rep-cell{background:var(--bg1);border:1px solid var(--line);border-radius:10px;padding:10px;text-align:center}
+.rep-cell b{display:block;font-family:var(--mono);font-size:20px;color:var(--cyan)}
+.rep-cell span{font-size:10px;color:var(--mut);letter-spacing:1px}
+.hm{display:flex;gap:4px;flex-wrap:wrap;margin:8px 0}
+.hm i{width:26px;height:26px;border-radius:6px;background:var(--bg1);border:1px solid var(--line);position:relative}
+.hm i.l1{background:rgba(32,255,143,.15);border-color:var(--green-dk)}
+.hm i.l2{background:rgba(32,255,143,.35);border-color:var(--green-dk)}
+.hm i.l3{background:rgba(32,255,143,.65);border-color:var(--green)}
+.hm i.today{box-shadow:0 0 0 2px var(--cyan)}
+.hm-lab{font-family:var(--mono);font-size:9px;color:var(--dim);text-align:center;margin-top:2px}
+.skbar{display:flex;align-items:center;gap:8px;margin:5px 0;font-family:var(--mono);font-size:11px}
+.skbar .n{width:74px;color:var(--mut)}
+.skbar .t{flex:1;height:8px;background:var(--bg1);border:1px solid var(--line);border-radius:5px;overflow:hidden}
+.skbar .t i{display:block;height:100%;background:linear-gradient(90deg,var(--green),var(--cyan))}
+.skbar .v{width:44px;text-align:right;color:var(--green)}
+/* zaman çizelgesi */
+.tl-row{display:flex;gap:8px;align-items:flex-start;padding:9px 10px;border:1px solid var(--line);border-left:3px solid var(--pc,var(--line2));border-radius:9px;background:var(--bg1);margin-bottom:6px;cursor:pointer;font-size:12.5px}
+.tl-row:active{background:var(--sf3)}
+.tl-row.marked{border-color:var(--gold);box-shadow:0 0 12px rgba(255,215,94,.15)}
+.tl-ts{font-family:var(--mono);font-size:10.5px;color:var(--mut);flex:none;width:118px}
+.tl-tag{font-family:var(--mono);font-size:9px;padding:2px 6px;border-radius:5px;background:var(--sf);color:var(--pc,var(--mut));flex:none}
+.tl-det{margin-top:5px;font-size:12px;color:var(--sand);padding-left:4px;border-left:2px solid var(--line2)}
+/* AD grafik */
+.adg-wrap{display:flex;flex-direction:column;gap:6px;margin:10px 0}
+.adg-node{display:flex;align-items:center;gap:10px;padding:11px 12px;border:1px solid var(--line2);border-radius:11px;background:var(--bg1);cursor:pointer;font-family:var(--mono);font-size:12.5px}
+.adg-node:active{transform:scale(.98)}
+.adg-node.done{border-color:var(--green);background:var(--green-gl);color:var(--green)}
+.adg-node.target{border-color:var(--gold)}
+.adg-edge{font-family:var(--mono);font-size:10px;color:var(--magenta);padding:2px 0 2px 26px;letter-spacing:1px}
+.adg-edge::before{content:'↓ '}
+/* bulut konsolu */
+.cl-pre{background:#050a10;border:1px solid var(--line2);border-radius:10px;padding:10px;font-family:var(--mono);font-size:11.5px;color:#cfe7ff;white-space:pre-wrap;word-break:break-all;max-height:38vh;overflow-y:auto;margin:8px 0}
+.cl-warn{color:var(--red);font-weight:700}
+/* kripto lab */
+.rsa-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.rsa-out{background:#050a10;border:1px solid var(--green-dk);border-radius:9px;padding:9px 11px;font-family:var(--mono);font-size:12px;color:var(--green);word-break:break-all;margin:6px 0}
+.ecb-cv{width:100%;border-radius:10px;border:1px solid var(--line2);image-rendering:pixelated}
+@media(max-width:480px){.rsa-grid{grid-template-columns:1fr}.tl-ts{width:96px}}

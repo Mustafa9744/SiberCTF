@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <include domain="sharedpref" path="." />
+        <include domain="file" path="app_webview/Local Storage/" />
+        <exclude domain="file" path="app_webview/Cache/" />
+    </cloud-backup>
+    <device-transfer>
+        <include domain="sharedpref" path="." />
+        <include domain="file" path="app_webview/Local Storage/" />
+        <exclude domain="file" path="app_webview/Cache/" />
+    </device-transfer>
+</data-extraction-rules>
